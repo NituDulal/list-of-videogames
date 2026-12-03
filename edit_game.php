@@ -1,0 +1,1 @@
+<?php require __DIR__.'/includes/bootstrap.php'; logged(); game_form(game_id());

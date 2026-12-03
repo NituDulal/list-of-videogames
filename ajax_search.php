@@ -1,0 +1,1 @@
+<?php require __DIR__.'/includes/bootstrap.php';if(empty($_SESSION['uid'])){http_response_code(401);exit;}header('Content-Type: application/json; charset=utf-8');echo json_encode(search_games($_GET),JSON_INVALID_UTF8_SUBSTITUTE|JSON_THROW_ON_ERROR);

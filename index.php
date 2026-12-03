@@ -1,0 +1,1 @@
+<?php require __DIR__.'/includes/bootstrap.php'; redirect(empty($_SESSION['uid'])?'login.php':'list-games.php');

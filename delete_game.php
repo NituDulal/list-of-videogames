@@ -1,0 +1,1 @@
+<?php require __DIR__.'/includes/bootstrap.php'; logged(); $id=game_id();$game=get_game($id);if($_SERVER['REQUEST_METHOD']==='POST'){csrf();$db->prepare('DELETE FROM videogames WHERE game_id=?')->execute([$id]);redirect('list-games.php');}render('delete.twig',['game'=>$game]);

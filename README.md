@@ -1,1 +1,4 @@
-# list-of-videogames
+# GameVault starter
+Upload the gamevault folder into public_html alongside vendor. Create game_config.php in your home directory (outside public_html) containing `<?php return ['password'=>'YOUR_DATABASE_PASSWORD'];`. Keep it out of Git. Use chmod 600 if PHP runs as your account; if PHP runs as www-data, ask university IT for an approved private configuration mechanism. Do not make credentials world-readable. On a supported filesystem and with university approval, a named ACL for www-data can grant read access. Shared www-data is not isolation between student applications.
+
+Uses existing videogames and game_users tables. Ratings are integer 0–10. All authenticated users can edit the shared catalogue. The arithmetic CAPTCHA is a basic coursework demonstration, not robust bot protection. Test CRUD, registration, incorrect CAPTCHA, logged-out access, combined filters (2022 and minimum 9 should return Elden Ring on original data), and AJAX requests. Run OWASP PTK on the actual site and document genuine results. PHP syntax checked locally; database, Twig rendering and browser behavior require deployment tests.

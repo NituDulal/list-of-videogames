@@ -1,0 +1,1 @@
+<?php require __DIR__.'/includes/bootstrap.php';logged();render('search.twig',['games'=>search_games($_GET),'filters'=>$_GET]);

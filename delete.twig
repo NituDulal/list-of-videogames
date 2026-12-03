@@ -1,0 +1,1 @@
+{% extends "base.twig" %}{% block content %}<section class="panel"><h1>Delete game?</h1><p>{{ game.game_name }}</p><form method="post"><input type="hidden" name="csrf" value="{{ csrf }}"><button>Confirm deletion</button> <a href="list-games.php">Cancel</a></form></section>{% endblock %}
